@@ -1,4 +1,4 @@
-# Sparkler Portfolio Hub
+# Portfolio
 
 ## Project info
 
